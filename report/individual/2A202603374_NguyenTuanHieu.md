@@ -4,7 +4,7 @@
 
 - Họ và tên — Nguyễn Tuấn Hiếu
 - MSSV — 2A202603374
-- Repo — [GitHub](https://github.com/tuanhieu1162004-hub/K5-L34-Track3-DAY18-NguyenTuanHieu-2A202603374-MemorySystems4Agent)
+- Repo — [GitHub](https://github.com/tuanhieu1162004-hub/K5-L3A-Track3-Day18-NguyenTuanHieu-2A202603374-MemorySystems4Agent)
 - Commit code, test và log đã kiểm chứng — `943f25f`.
 - Môi trường — Windows, PowerShell, Python 3.11.9. Cài core với `python -m pip install -r lab/config/requirements.txt`.
 
